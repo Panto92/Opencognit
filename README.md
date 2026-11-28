@@ -1,10 +1,10 @@
 <div align="center">
 
-![OpenCognit: You think. They build.](docs/img/banner.jpg)
+![OpenCognit: The ADE for your coding agents.](docs/img/banner.jpg)
 
 # OpenCognit
 
-**Every coding agent. One window.**
+**The ADE for your coding agents.**
 
 Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, let one of them orchestrate the others, and have every result checked before it reaches your project. Locally, with the subscriptions you already have.
 
@@ -20,7 +20,7 @@ Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, let one of the
 
 </div>
 
-![Grid of agent sessions](docs/img/grid.png)
+![Grid of agent sessions](docs/img/grid.jpg)
 
 > **This repository used to host the open-source OpenCognit agent platform.** That project is discontinued. Its code stays available under the MIT license in the [`legacy`](../../tree/legacy) branch. OpenCognit continues as the desktop app described here, which is a commercial product and not open source. This repository is now its public home: releases, issues, and discussion.
 
@@ -34,27 +34,45 @@ Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, let one of the
 - **Your usage, added up.** Tokens of all CLIs from their local logs, per day, model and project.
 
 
+## One harness for every agent
+
+![Harness: what flows into every agent, graded A to D](docs/img/harness.jpg)
+
+Every coding CLI brings its own instructions, tools and approvals. OpenCognit puts **one harness** on top: the same `AGENTS.md`, the same MCP servers and the same guardrails for every agent — and a **grade from A to D** that tells you when something is off: an `AGENTS.md` that's too large, references to files that no longer exist, a tool missing in one CLI, outdated decisions in the project memory. One click hands the cleanup to an agent.
+
 ## A look inside
 
 ![Neurons](docs/img/neurons.webp)
 
 Neurons: every agent is a ring at the folder it works in. Pulses run along the branches in the agent's colour when it reads or changes a file.
 
-![The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.](docs/img/orchestrator.png)
+![The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.](docs/img/orchestrator.jpg)
 
 The orchestrator hands out tasks and reports back what is done, what failed and what needs your decision.
 
-![Guardrails](docs/img/guardrail.png)
+![Control room](docs/img/control-room.jpg)
 
-Guardrails: a push to the remote waits for your approval.
+Control room: what needs you right now, running tasks, results and conflicts at a glance.
 
-![Atlas](docs/img/atlas.png)
+![Terminal](docs/img/terminal.jpg)
+
+Terminal: your own shell below the agents, in the same project.
+
+![Guardrails](docs/img/guardrails.jpg)
+
+Guardrails: a push waits for your approval — or is decided right away in autonomous mode.
+
+![Usage](docs/img/usage.jpg)
+
+Usage: tokens of every CLI from their local logs, with the API value.
+
+![Preview](docs/img/preview.jpg)
+
+Live preview: the result right next to your agents.
+
+![Atlas](docs/img/atlas.jpg)
 
 Atlas: the project as a brain map, one lobe per area. You see which agent works where and which areas changed today.
-
-![Editor](docs/img/editor.png)
-
-Editor: read and change the project's files without leaving the app.
 
 ## Privacy
 

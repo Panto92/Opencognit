@@ -1,10 +1,10 @@
 <div align="center">
 
-![OpenCognit: You think. They build.](docs/img/banner.jpg)
+![OpenCognit: The ADE for your coding agents.](docs/img/banner.jpg)
 
 # OpenCognit
 
-**Alle Coding-Agenten. Ein Fenster.**
+**Die ADE für deine Coding-Agenten.**
 
 Claude Code, Codex, Gemini CLI, Kimi und Hermes nebeneinander, einer steuert die anderen, und jedes Ergebnis wird geprüft, bevor es in deinem Projekt landet. Lokal, mit den Abos, die du schon hast.
 
@@ -20,7 +20,7 @@ Claude Code, Codex, Gemini CLI, Kimi und Hermes nebeneinander, einer steuert die
 
 </div>
 
-![Raster mit Agenten-Sessions](docs/img/grid.png)
+![Raster mit Agenten-Sessions](docs/img/grid.jpg)
 
 > **In diesem Repository lag früher die quelloffene Agenten-Plattform OpenCognit.** Dieses Projekt ist eingestellt. Der Code bleibt unter der MIT-Lizenz im Branch [`legacy`](../../tree/legacy) verfügbar. OpenCognit geht als die hier beschriebene Desktop-App weiter. Sie ist ein kommerzielles Produkt und nicht quelloffen. Dieses Repository ist jetzt ihre öffentliche Adresse: Releases, Fehlermeldungen und Austausch.
 
@@ -34,27 +34,45 @@ Claude Code, Codex, Gemini CLI, Kimi und Hermes nebeneinander, einer steuert die
 - **Dein Verbrauch, zusammengezählt.** Tokens aller CLIs aus ihren lokalen Protokollen, je Tag, Modell und Projekt.
 
 
+## Ein Harness für alle Agenten
+
+![Harness: was in jeden Agenten fließt, mit Note von A bis D](docs/img/harness.jpg)
+
+Jede Coding-CLI bringt eigene Anweisungen, Werkzeuge und Freigaben mit. OpenCognit legt **einen Harness** darüber: dieselbe `AGENTS.md`, dieselben MCP-Server und dieselben Guardrails für jeden Agenten — und eine **Note von A bis D**, die zeigt, wenn etwas nicht stimmt: eine zu große `AGENTS.md`, Verweise auf Dateien, die es nicht mehr gibt, ein Werkzeug, das einer CLI fehlt, überholte Entscheidungen im Projektgedächtnis. Ein Klick übergibt das Aufräumen an einen Agenten.
+
 ## Ein Blick hinein
 
 ![Neuronen](docs/img/neurons.webp)
 
 Neuronen: Jeder Agent ist ein Ring an dem Ordner, in dem er arbeitet. Impulse laufen in seiner Farbe über die Äste, wenn er eine Datei liest oder ändert.
 
-![Der Orchestrator verteilt Aufträge und meldet, was fertig ist, was scheiterte und was du entscheiden musst.](docs/img/orchestrator.png)
+![Der Orchestrator verteilt Aufträge und meldet, was fertig ist, was scheiterte und was du entscheiden musst.](docs/img/orchestrator.jpg)
 
 Der Orchestrator verteilt Aufträge und meldet, was fertig ist, was scheiterte und was du entscheiden musst.
 
-![Guardrails](docs/img/guardrail.png)
+![Leitstand](docs/img/control-room.jpg)
 
-Guardrails: Ein Push zum Server wartet auf deine Freigabe.
+Leitstand: was dich gerade braucht, laufende Aufträge, Ergebnisse und Konflikte auf einen Blick.
 
-![Atlas](docs/img/atlas.png)
+![Terminal](docs/img/terminal.jpg)
+
+Terminal: deine eigene Shell unter den Agenten, im selben Projekt.
+
+![Guardrails](docs/img/guardrails.jpg)
+
+Guardrails: ein Push wartet auf deine Freigabe — oder wird im autonomen Modus sofort entschieden.
+
+![Verbrauch](docs/img/usage.jpg)
+
+Verbrauch: Tokens aller CLIs aus ihren lokalen Protokollen, mit API-Gegenwert.
+
+![Vorschau](docs/img/preview.jpg)
+
+Live-Vorschau: das Ergebnis direkt neben den Agenten.
+
+![Atlas](docs/img/atlas.jpg)
 
 Atlas: das Projekt als Hirnkarte, ein Lappen je Bereich. Du siehst, welcher Agent wo arbeitet und welche Bereiche sich heute geändert haben.
-
-![Editor](docs/img/editor.png)
-
-Editor: Dateien des Projekts lesen und ändern, ohne die App zu verlassen.
 
 ## Datenschutz
 
