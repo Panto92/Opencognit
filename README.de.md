@@ -18,7 +18,7 @@ Claude Code, Codex, Gemini CLI, Kimi und Hermes nebeneinander, einer steuert die
 
 **macOS** (Apple Silicon, Beta) — im Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Panto92/Opencognit&type=Date)](https://star-history.com/#Panto92/Opencognit&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=Panto92/Opencognit&type=Date&v=2)](https://star-history.com/#Panto92/Opencognit&Date)
 
 ⭐ **Gefällt es dir? [Gib OpenCognit einen Stern auf GitHub](https://github.com/Panto92/Opencognit)** — so finden es andere leichter.
 
