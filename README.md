@@ -18,8 +18,6 @@ Run Claude Code, Codex, Gemini CLI, Kimi and Hermes side by side, let one of the
 
 **macOS** (Apple Silicon, beta) — in Terminal: `curl -fsSL https://opencognit.com/install.sh | sh`
 
-[![Star History Chart](https://api.star-history.com/svg?repos=Panto92/Opencognit&type=Date&v=2)](https://star-history.com/#Panto92/Opencognit&Date)
-
 ⭐ **Like it? [Star OpenCognit on GitHub](https://github.com/Panto92/Opencognit)** — it helps others find it.
 
 
