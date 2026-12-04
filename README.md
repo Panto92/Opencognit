@@ -77,6 +77,14 @@ Live preview: the result right next to your agents.
 
 Atlas: the project as a brain map, one lobe per area. You see which agent works where and which areas changed today.
 
+![Code graph](docs/img/code-graph.jpg)
+
+Code graph: functions, calls and imports as a map, built locally with the open-source [Graphify](https://github.com/Graphify-Labs/graphify). Agents ask it what depends on a function before they change it, and every change shows who still uses it.
+
+![Styles](docs/img/styles.jpg)
+
+Three looks: OpenCognit, Graphit and Light.
+
 ## Privacy
 
 OpenCognit runs on your machine and uses the subscriptions you already have with each CLI vendor. It has no server of ours in the loop and sends no telemetry. The event log stays in a local database; full terminal output is never stored in it. The app itself only goes online for a short, documented list of things: the update check, a package-name lookup on npm/PyPI before an agent installs something, and features you switch on yourself. The [full list](https://opencognit.com/docs/en/security) says when, where and what, so you can check it with a firewall such as OpenSnitch or Portmaster.

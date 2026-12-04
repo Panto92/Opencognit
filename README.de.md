@@ -77,6 +77,14 @@ Live-Vorschau: das Ergebnis direkt neben den Agenten.
 
 Atlas: das Projekt als Hirnkarte, ein Lappen je Bereich. Du siehst, welcher Agent wo arbeitet und welche Bereiche sich heute geändert haben.
 
+![Code-Graph](docs/img/code-graph.jpg)
+
+Code-Graph: Funktionen, Aufrufe und Importe als Karte, lokal berechnet mit dem quelloffenen [Graphify](https://github.com/Graphify-Labs/graphify). Agenten fragen ihn, was von einer Funktion abhängt, bevor sie sie ändern, und jede Änderung zeigt, wer sie noch benutzt.
+
+![Stile](docs/img/styles.jpg)
+
+Drei Stile: OpenCognit, Graphit und Hell.
+
 ## Datenschutz
 
 OpenCognit läuft auf deinem Rechner und nutzt die Abos, die du bei den Anbietern der CLIs schon hast. Es gibt keinen Server von uns dazwischen und keine Telemetrie. Das Ereignisprotokoll bleibt in einer lokalen Datenbank; vollständige Terminal-Ausgaben werden dort nie gespeichert. Die App selbst geht nur für eine kurze, dokumentierte Liste ins Netz: die Update-Prüfung, eine Abfrage des Paketnamens bei npm/PyPI, bevor ein Agent etwas installiert, und Funktionen, die du selbst einschaltest. Die [vollständige Liste](https://opencognit.com/docs/de/security) nennt wann, wohin und was, damit du es mit einer Firewall wie OpenSnitch oder Portmaster nachprüfen kannst.
